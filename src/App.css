@@ -44,8 +44,8 @@ input {
 button {
   width: 100%;
   padding: 8px;
-  background: #2563eb;
-  /* background: hotpink; */
+  /* background: #2563eb; */
+  background: indianred;
   color:  honeydew;
   border: none;
   cursor: pointer;
@@ -53,8 +53,8 @@ button {
 }
 
 button:hover {
-  /* background: #1e40af; */
-  background: greenyellow;
+  background: #1e40af;
+  /* background: greenyellow; */
 }
 
 .login-box {
